@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Web</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo"></div>
+          <h1>Weather Web</h1>
+        </div>
+        <div class="controls">
+          <input
+            id="cityInput"
+            class="input"
+            placeholder="Search city (e.g. London)"
+          />
+          <button id="searchBtn" class="button primary">Search</button>
+          <button id="locateBtn" class="button ghost">📍 Locate me</button>
+        </div>
+      </header>
+
+      <section class="card" id="currentCard">
+        <div class="current">
+          <div>
+            <div id="currentCity" class="desc">—</div>
+            <div class="temp" id="currentTemp">—</div>
+            <div class="desc" id="currentDesc">—</div>
+            <div class="meta" id="currentMeta">—</div>
+          </div>
+          <div class="icon" id="currentIcon"></div>
+        </div>
+        <div class="stats">
+          <div class="stat">Humidity: <span id="statHumidity">—</span></div>
+          <div class="stat">Wind: <span id="statWind">—</span></div>
+          <div class="stat">Feels: <span id="statFeels">—</span></div>
+        </div>
+        <div class="error" id="errorBox"></div>
+      </section>
+
+      <div class="footer">
+        <div>
+          <span class="loading" id="loading"
+            ><span class="spinner"></span> Loading…</span
+          >
+          <span id="updateTime"></span>
+        </div>
+        <div>
+          Data by
+          <a
+            class="link"
+            href="https://openweathermap.org/"
+            target="_blank"
+            rel="noreferrer"
+            >OpenWeather</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
