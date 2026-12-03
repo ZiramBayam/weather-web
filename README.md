@@ -1,11 +1,11 @@
 # Weather Web
 
-Dashboard cuaca sederhana dalam HTML, CSS, dan JavaScript. Cari kota atau izinkan akses lokasi untuk melihat suhu saat ini, kondisi cuaca, kelembapan, kecepatan angin, dan suhu yang terasa.
+A current-weather dashboard written in HTML, CSS, and JavaScript. Search by city or allow location access to see the temperature, weather conditions, humidity, wind speed, and feels-like temperature.
 
-## Menjalankan lokal
+## Run locally
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Buka <http://localhost:8000>. Pencarian kota menggunakan OpenWeatherMap dan membutuhkan koneksi internet serta kunci API yang valid. Tombol lokasi juga membutuhkan izin lokasi dari browser.
+Open <http://localhost:8000>. City searches use OpenWeatherMap and require an internet connection and a valid API key. The location button also needs browser location permission.
